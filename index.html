@@ -1,0 +1,333 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;The Mastermind Architect | Mind, Body, &amp; Business&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Load Tailwind CSS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Load Font Awesome for Icons --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Define the Custom Color Palette */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>:root {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--color-primary: #081a28; /* Deep Navy Blue */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--color-secondary: #1f2937; /* Classic Charcoal (Dark Gray) */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--color-accent: #facc15; /* Mustard Yellow */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--color-text-light: #e5e7eb;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--color-text-dim: #9ca3af;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Inter', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: var(--color-primary);<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--color-text-light);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Custom Accent Line for Titles */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.section-title {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding-bottom: 0.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.section-title::after {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>content: '';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>bottom: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 50px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 3px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: var(--color-accent);<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 9999px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.bg-card {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: var(--color-secondary);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.accent-text {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--color-accent);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.accent-bg {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: var(--color-accent);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #111827; /* Dark text on bright background */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body class="antialiased"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Navigation Bar --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;nav class="sticky top-0 z-50 bg-[var(--color-primary)]/90 backdrop-blur-md shadow-xl border-b border-[var(--color-secondary)]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex justify-between items-center h-16"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#home" class="text-2xl font-bold text-white tracking-wider"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>MASTERMIND</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex space-x-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;a href="#science" class="text-gray-300 hover:accent-text transition duration-150 rounded-full py-1 px-3 hidden sm:block"&gt;Mind&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;a href="#fitness" class="text-gray-300 hover:accent-text transition duration-150 rounded-full py-1 px-3 hidden sm:block"&gt;Body&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;a href="#business" class="text-gray-300 hover:accent-text transition duration-150 rounded-full py-1 px-3 hidden sm:block"&gt;Business&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;a href="#services" class="text-gray-300 hover:accent-text transition duration-150 rounded-full py-1 px-3 hidden sm:block"&gt;Services&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;a href="#contact" class="accent-bg hover:bg-yellow-400 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold transition duration-300 shadow-md"&gt;Get Started&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/nav&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;main class="pt-8"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Hero Section (Steven Bartlett / Entrepreneurial Focus) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section id="home" class="py-20 sm:py-32 bg-[var(--color-primary)] border-b border-[var(--color-secondary)]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="max-w-4xl mx-auto"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="accent-text font-semibold text-sm uppercase tracking-widest block mb-4"&gt;MINDSET • HABITS • RESULTS&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h1 class="text-5xl sm:text-7xl font-extrabold text-white leading-tight mb-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Build the Life of an &lt;span class="accent-text"&gt;Architect&lt;/span&gt;, Not a Victim.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-xl text-gray-400 mb-10 max-w-2xl mx-auto"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Combining the science of people, the discipline of elite training, and the mindset of a successful entrepreneur.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;a href="#business" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-full text-gray-900 accent-bg hover:bg-yellow-400 shadow-lg transform hover:scale-105 transition duration-300 ease-in-out"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Access the Latest Podcast</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;svg class="ml-2 -mr-1 h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Section 1: The Human Science (Science of People) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section id="science" class="py-16 sm:py-24 bg-[var(--color-primary)] border-b border-[var(--color-secondary)]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="section-title text-4xl font-bold text-white mb-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>1. The Human Science</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-xl text-gray-400 mb-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>Decode behavior, master social dynamics, and boost your charisma with science-backed research.</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="grid grid-cols-1 md:grid-cols-3 gap-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Article Card 1 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-card rounded-xl shadow-2xl p-6 hover:ring-2 hover:ring-yellow-500 transition duration-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-xl font-semibold accent-text mb-2"&gt;Body Language Secrets&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-gray-400 mb-4"&gt;Learn how to read micro-expressions and project high-power nonverbals instantly.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#" class="accent-text hover:text-yellow-400 font-medium text-sm flex items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>Read Article</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;svg class="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"&gt;&lt;/path&gt;&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Article Card 2 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-card rounded-xl shadow-2xl p-6 hover:ring-2 hover:ring-yellow-500 transition duration-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-xl font-semibold accent-text mb-2"&gt;Charisma Hacks&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-gray-400 mb-4"&gt;6 proven steps to hold a dazzling conversation and be the most memorable person in the room.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#" class="accent-text hover:text-yellow-400 font-medium text-sm flex items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>Take the Quiz</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;svg class="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"&gt;&lt;/path&gt;&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Article Card 3 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-card rounded-xl shadow-2xl p-6 hover:ring-2 hover:ring-yellow-500 transition duration-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-xl font-semibold accent-text mb-2"&gt;Influence &amp; Persuasion&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-gray-400 mb-4"&gt;Applying psychological laws to negotiations, leadership, and daily self-advocacy.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#" class="accent-text hover:text-yellow-400 font-medium text-sm flex items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>Start Learning</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;svg class="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"&gt;&lt;/path&gt;&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Section 2: The Physical Engine (Bridget McCann Trainer) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section id="fitness" class="py-16 sm:py-24 bg-[var(--color-secondary)] border-b border-gray-700"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="section-title text-4xl font-bold text-white mb-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>2. The Physical Engine</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-xl text-gray-300 mb-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>Elite coaching and sustainable systems for fitness, nutrition, and ultimate accountability.</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="grid grid-cols-1 md:grid-cols-2 gap-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Feature 1: Customized Training --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-[var(--color-primary)] rounded-xl p-8 shadow-2xl border-l-4 border-yellow-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-2xl font-bold text-white mb-3 flex items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="mr-3 accent-text"&gt;🔥&lt;/span&gt; Customized Training Plans</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-gray-400"&gt;We don't do 'cookie-cutter' programs. Your plan is based on your lifestyle, body composition, and long-term goals. Get the structure you need.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Feature 2: Accountability Coaching --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-[var(--color-primary)] rounded-xl p-8 shadow-2xl border-l-4 border-yellow-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-2xl font-bold text-white mb-3 flex items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="mr-3 accent-text"&gt;🎯&lt;/span&gt; 24/7 Accountability</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-gray-400"&gt;Stop falling off the wagon. Our coaching model provides continuous support and tracking to ensure you hit every milestone, every time.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="text-center mt-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;a href="#contact" class="inline-flex items-center justify-center px-6 py-3 border border-yellow-500 text-base font-medium rounded-full accent-text bg-[var(--color-primary)] hover:accent-bg hover:text-gray-900 transition duration-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Explore 1:1 Coaching Options</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Section 3: The Entrepreneurial Journey (Steven Bartlett) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section id="business" class="py-16 sm:py-24 bg-[var(--color-primary)] border-b border-[var(--color-secondary)]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="section-title text-4xl font-bold text-white mb-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>3. The Entrepreneurial Journey</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-xl text-gray-400 mb-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>Unfiltered wisdom, lessons from the greatest minds, and actionable insight into building systems and wealth.</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="grid grid-cols-1 lg:grid-cols-3 gap-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Podcast Feature (Occupies 2 columns on large screens, or 1 column on small screens) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="lg:col-span-2 bg-card rounded-xl shadow-2xl p-8 order-2 lg:order-1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-3xl font-bold text-white mb-4 flex items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="mr-3 accent-text"&gt;🎙️&lt;/span&gt; The Daily Journal Podcast</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-gray-400 mb-6"&gt;Deep-dive conversations with world-class CEOs, investors, and psychologists on what it truly takes to succeed and sustain success. New episodes every Monday.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-full text-gray-900 accent-bg hover:bg-yellow-400 transition duration-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>Listen to the Latest Episode</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Resources (Original Third Column Content, moved up using order on large screens) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-card rounded-xl shadow-2xl p-8 order-1 lg:order-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-2xl font-bold text-white mb-4 flex items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="mr-3 accent-text"&gt;📚&lt;/span&gt; Essential Reading</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="space-y-3 text-gray-400"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;span class="accent-text mr-2"&gt;→&lt;/span&gt; The 33 Laws of Business Clarity</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;span class="accent-text mr-2"&gt;→&lt;/span&gt; Atomic Habits for Entrepreneurs</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li class="flex items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;span class="accent-text mr-2"&gt;→&lt;/span&gt; The CEO's Guide to Social Influence</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#" class="text-sm font-medium mt-6 inline-block accent-text hover:text-yellow-400"&gt;View All Resources &amp;rarr;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Humble Beginnings Card (Full width row below the 3-column content) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="lg:col-span-3 bg-gray-700 rounded-xl shadow-2xl p-8 mt-4 border-t-4 border-yellow-500 order-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-3xl font-bold text-white mb-4 flex items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="mr-3 text-white"&gt;&lt;i class="fa-solid fa-house-chimney-crack"&gt;&lt;/i&gt;&lt;/span&gt; From Humble Beginnings</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-gray-300 text-lg mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>The foundation of true mastery is built on grit and necessity. The journey started with nothing—a university dropout operating out of his bedroom.<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-gray-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>This experience taught us that resources are secondary to resourcefulness. The content here channels that raw, no-excuses mindset into actionable steps for *your* career and financial growth.</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#" class="text-sm font-medium mt-6 inline-block accent-text hover:text-yellow-400"&gt;Learn About the 'Dropout' Mindset &amp;rarr;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- NEW Section 4: How I Can Help You (Services) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section id="services" class="py-16 sm:py-24 bg-[var(--color-secondary)] border-b border-gray-700"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="section-title text-4xl font-bold text-white mb-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>4. How I Can Help You</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-xl text-gray-300 mb-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>Choose the pathway that best fits your goals for deep mastery and professional advancement.</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="grid grid-cols-1 md:grid-cols-3 gap-8"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Service 1: 1-2-1 Conversation --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-[var(--color-primary)] rounded-xl shadow-2xl p-6 border-t-4 border-yellow-500 transition duration-300 hover:shadow-yellow-500/20"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="accent-text text-4xl mb-4"&gt;&lt;i class="fa-solid fa-headset"&gt;&lt;/i&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-2xl font-bold text-white mb-3"&gt;1-2-1 Conversation&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-gray-400 mb-4"&gt;Dedicated, personalized coaching sessions. We diagnose your unique challenges—from body language pitfalls to career negotiations—and build a custom action plan.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="text-sm text-gray-400 space-y-2 mt-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;&lt;i class="fa-solid fa-check accent-text mr-2"&gt;&lt;/i&gt; Private, confidential dialogue&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;&lt;i class="fa-solid fa-check accent-text mr-2"&gt;&lt;/i&gt; Focused strategy development&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Service 2: People's School (Education) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-[var(--color-primary)] rounded-xl shadow-2xl p-6 border-t-4 border-yellow-500 transition duration-300 hover:shadow-yellow-500/20"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="accent-text text-4xl mb-4"&gt;&lt;i class="fa-solid fa-graduation-cap"&gt;&lt;/i&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-2xl font-bold text-white mb-3"&gt;People's School&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-gray-400 mb-4 font-semibold"&gt;Comprehensive online education in two specialized tracks:&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;ul class="text-sm text-gray-400 space-y-2 mt-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;&lt;i class="fa-solid fa-balance-scale accent-text mr-2"&gt;&lt;/i&gt; **Legal Mastery:** Pre-LLB to PhD Law programs.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;li&gt;&lt;i class="fa-solid fa-briefcase accent-text mr-2"&gt;&lt;/i&gt; **Business &amp; Entrepreneurship:** Startup strategy and scaling skills.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Service 3: Literature (Coming Soon) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-[var(--color-primary)] rounded-xl shadow-2xl p-6 border-t-4 border-yellow-500 transition duration-300 hover:shadow-yellow-500/20 opacity-75"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="accent-text text-4xl mb-4"&gt;&lt;i class="fa-solid fa-book-open"&gt;&lt;/i&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-2xl font-bold text-white mb-3"&gt;Literature&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-gray-400 mb-4"&gt;A powerful, written archive of deep analysis and actionable frameworks. This section is currently under development.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="mt-4 text-center p-3 border border-yellow-500 rounded-lg accent-text font-bold"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>COMING SOON</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Call to Action / Contact --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section id="contact" class="py-16 sm:py-24 bg-[var(--color-primary)]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-4xl font-bold text-white mb-4"&gt;Ready to Master All Three?&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-xl text-gray-400 mb-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>Join the community of driven individuals optimizing their social presence, physical health, and financial trajectory.</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;form class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;input type="email" placeholder="Enter your email address" class="w-full sm:w-80 px-5 py-3 rounded-full text-gray-900 bg-white border border-gray-300 focus:ring-yellow-500 focus:border-yellow-500" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button type="submit" class="w-full sm:w-auto px-6 py-3 accent-bg hover:bg-yellow-400 text-gray-900 font-semibold rounded-full shadow-lg transform hover:scale-105 transition duration-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Sign Up for the Weekly Dispatch</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/form&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/main&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Footer --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;footer class="bg-[var(--color-secondary)] border-t border-[var(--color-secondary)] py-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-500 text-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;&amp;copy; 2024 The Mastermind Architect. All rights reserved.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="mt-4 space-x-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#" class="hover:accent-text"&gt;Privacy Policy&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="text-gray-600"&gt;|&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#" class="hover:accent-text"&gt;Terms of Service&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="text-gray-600"&gt;|&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#" class="hover:accent-text"&gt;Sitemap&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
